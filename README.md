@@ -24,7 +24,7 @@ Die Setups sind nicht digital signiert. Windows zeigt beim ersten Start daher ev
 
 ## Updates
 
-RDM prüft beim Start, ob hier ein neueres Release liegt, und installiert es auf Wunsch per Klick. Dafür in RDM unter **Ansicht → Einstellungen → Updates** das Repository `knuspi1205/RDM` eintragen (ist ab Version 1.0.1 vorbelegt).
+RDM prüft beim Start, ob hier ein neueres Release liegt, und installiert es auf Wunsch per Klick. Dafür in RDM unter **Ansicht → Einstellungen → Updates** das Repository `knuspi1205/RDM` eintragen (ist bereits vorbelegt).
 
 ## Systemvoraussetzungen
 
