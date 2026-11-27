@@ -5,7 +5,7 @@ Ein Windows-Programm, das **RDP-**, **SSH-** und **Web-Verbindungen** als Tabs i
 - **RDP:** Remotedesktop direkt im Tab, die Auflösung passt sich automatisch an.
 - **SSH:** Eingebautes Terminal, kein PuTTY nötig.
 - **Webseiten:** Eingebauter Browser, der Login-Formulare automatisch ausfüllt.
-- **VMware:** vCenter einbinden – alle VMs landen im Baum und öffnen als eingebettete Konsole; „Einfügen" tippt die Zwischenablage in die VM. Die Konsolen-Komponente wird beim ersten Verbinden automatisch vom vCenter geladen (nichts zu installieren).
+- **VMware:** vCenter einbinden – alle VMs landen im Baum und öffnen als eingebettete Konsole; „Einfügen" tippt die Zwischenablage in die VM. Die Konsolen-Komponente wird schon beim Anlegen des vCenters automatisch beschafft (nichts zu installieren; bei externem Login einmal selbst anmelden).
 - **Anmeldeprofile:** Zugangsdaten einmal anlegen und für viele Verbindungen nutzen.
 - **Sicherheit:** Passwörter sind mit dem Windows-Konto verschlüsselt (DPAPI).
 - **Oberfläche:** Menüband (Ribbon), Hell/Dunkel-Design.
