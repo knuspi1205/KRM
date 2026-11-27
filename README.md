@@ -18,8 +18,6 @@ Die Setups liegen unter **[Releases](../../releases/latest)**:
 | `KRM-Setup-x64-<Version>.exe` | normale Intel/AMD-PCs und Notebooks |
 | `KRM-Setup-arm64-<Version>.exe` | Windows auf ARM (z. B. Snapdragon-Notebooks) |
 
-> Hinweis: Das Übergangs-Release 1.0.1 heißt aus technischen Gründen noch `RDM-Setup-...-1.0.1.exe`, installiert aber bereits „Knuspis Remote Manager". Ab 1.0.2 heißen die Dateien `KRM-Setup-...`.
-
 Das Setup installiert KRM für alle Benutzer nach `C:\Programme\KRM`. .NET ist bereits enthalten.
 
 Die Setups sind nicht digital signiert. Windows zeigt beim ersten Start daher eventuell „Der Computer wurde durch Windows geschützt" → **Weitere Informationen** → **Trotzdem ausführen**.
