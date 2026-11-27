@@ -1,4 +1,4 @@
-# RDM – Remote Desktop Manager
+# KRM – Knuspis Remote Manager
 
 Ein Windows-Programm, das **RDP-**, **SSH-** und **Web-Verbindungen** als Tabs in einem Fenster öffnet. Die Zugangsdaten werden gespeichert, damit man sich nicht jedes Mal neu anmelden muss.
 
@@ -15,16 +15,18 @@ Die Setups liegen unter **[Releases](../../releases/latest)**:
 
 | Datei | Für |
 |---|---|
-| `RDM-Setup-x64-<Version>.exe` | normale Intel/AMD-PCs und Notebooks |
-| `RDM-Setup-arm64-<Version>.exe` | Windows auf ARM (z. B. Snapdragon-Notebooks) |
+| `KRM-Setup-x64-<Version>.exe` | normale Intel/AMD-PCs und Notebooks |
+| `KRM-Setup-arm64-<Version>.exe` | Windows auf ARM (z. B. Snapdragon-Notebooks) |
 
-Das Setup installiert RDM für alle Benutzer nach `C:\Programme\RDM`. .NET ist bereits enthalten.
+> Hinweis: Das Übergangs-Release 1.0.1 heißt aus technischen Gründen noch `RDM-Setup-...-1.0.1.exe`, installiert aber bereits „Knuspis Remote Manager". Ab 1.0.2 heißen die Dateien `KRM-Setup-...`.
 
-Die Setups sind nicht digital signiert. Windows zeigt beim ersten Start daher eventuell „Der Computer wurde durch Windows geschützt“ → **Weitere Informationen** → **Trotzdem ausführen**.
+Das Setup installiert KRM für alle Benutzer nach `C:\Programme\KRM`. .NET ist bereits enthalten.
+
+Die Setups sind nicht digital signiert. Windows zeigt beim ersten Start daher eventuell „Der Computer wurde durch Windows geschützt" → **Weitere Informationen** → **Trotzdem ausführen**.
 
 ## Updates
 
-RDM prüft beim Start, ob hier ein neueres Release liegt, und installiert es auf Wunsch per Klick. Dafür in RDM unter **Ansicht → Einstellungen → Updates** das Repository `knuspi1205/RDM` eintragen (ist bereits vorbelegt).
+KRM prüft beim Start, ob hier ein neueres Release liegt, und installiert es auf Wunsch per Klick. Die Update-Quelle `knuspi1205/KRM` ist im Programm bereits eingetragen.
 
 ## Systemvoraussetzungen
 
