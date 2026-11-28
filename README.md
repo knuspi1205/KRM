@@ -2,7 +2,7 @@
 
 Ein Windows-Programm, das RDP-, SSH-, Web- und VMware-Verbindungen als Tabs in einem Fenster öffnet. Zugangsdaten werden gespeichert, damit du dich nicht jedes Mal neu anmelden musst.
 
-KRM ist mit **WPF** und einem **Menüband (Ribbon)** gebaut, mit Hell/Dunkel-Design. Aktuelle Version: **1.1.9.6**. Der frühere Windows-Forms-Prototyp liegt in `_alt-winforms\`.
+KRM ist mit **WPF** und einem **Menüband (Ribbon)** gebaut, mit Hell/Dunkel-Design. Aktuelle Version: **1.2.0**. Der frühere Windows-Forms-Prototyp liegt in `_alt-winforms\`.
 
 > **Hinweis zum internen Namen:** Das Produkt heißt „KRM – Knuspis Remote Manager". Der Projektordner (`D:\RDM`), der Code-Namensraum (`namespace RDM`) und der DPAPI-Schlüssel heißen aus Kompatibilitätsgründen weiter „RDM" — das ist nicht sichtbar und darf nicht geändert werden (sonst sind gespeicherte Passwörter nicht mehr lesbar).
 
