@@ -2,7 +2,7 @@
 
 Ein Windows-Programm, das RDP-, SSH-, Web- und VMware-Verbindungen als Tabs in einem Fenster öffnet. Zugangsdaten werden gespeichert, damit du dich nicht jedes Mal neu anmelden musst.
 
-KRM ist mit **WPF** und einem **Menüband (Ribbon)** gebaut, mit Hell/Dunkel-Design. Aktuelle Version: **1.1.9.5**. Der frühere Windows-Forms-Prototyp liegt in `_alt-winforms\`.
+KRM ist mit **WPF** und einem **Menüband (Ribbon)** gebaut, mit Hell/Dunkel-Design. Aktuelle Version: **1.1.9.6**. Der frühere Windows-Forms-Prototyp liegt in `_alt-winforms\`.
 
 > **Hinweis zum internen Namen:** Das Produkt heißt „KRM – Knuspis Remote Manager". Der Projektordner (`D:\RDM`), der Code-Namensraum (`namespace RDM`) und der DPAPI-Schlüssel heißen aus Kompatibilitätsgründen weiter „RDM" — das ist nicht sichtbar und darf nicht geändert werden (sonst sind gespeicherte Passwörter nicht mehr lesbar).
 
@@ -62,7 +62,7 @@ Die Dateinamen müssen mit `KRM-Setup-<arch>-` (oder `RDM-Setup-<arch>-`) beginn
 | RDP | Windows-Remotedesktop-Komponente (mstscax), im Tab eingebettet | Benutzer, Domäne und Passwort werden direkt übergeben. Die Auflösung passt sich der Tab-Größe an. |
 | SSH | Eingebautes Terminal: SSH.NET für die Verbindung, xterm.js (wie in VS Code) für die Anzeige | Passwort, Schlüsseldatei (OpenSSH oder PuTTY .ppk, das Passwort gilt dann als Passphrase) oder Abfrage beim Verbinden. |
 | Web | Eingebauter Edge-Browser (WebView2) | Das Login-Formular wird automatisch ausgefüllt, auf Wunsch auch abgeschickt. Auch HTTP-Basic-Auth wird unterstützt. Funktioniert HTTPS beim Öffnen nicht, wird automatisch HTTP versucht (pro Verbindung abschaltbar). |
-| VMware | vCenter (vSphere-API) + eingebettete WebMKS-Konsole (WebView2) | Server, Benutzer und Passwort eingeben; KRM holt alle VMs in den Baum (frei verschieb- und umbenennbar, „VMs laden" aktualisiert). Eine VM öffnet die Konsole als Tab. „Einfügen" tippt die Zwischenablage als Tastatureingabe in die VM (ohne VMware Tools, Richtung PC → VM). Die Konsolen-Komponente (VMware WebMKS SDK) ist in KRM enthalten; eine VM öffnet die Konsole direkt im Tab, ohne weitere Anmeldung. |
+| VMware | vCenter (vSphere-API) + eingebettete WebMKS-Konsole (WebView2) | Server, Benutzer und Passwort eingeben; KRM holt alle VMs in den Baum (frei verschieb- und umbenennbar, „VMs laden" aktualisiert). Eine VM öffnet die Konsole als Tab. „Einfügen" tippt die Zwischenablage als Tastatureingabe in die VM (ohne VMware Tools, Richtung PC → VM). Die Konsolen-Komponente (VMware WebMKS SDK) ist in KRM enthalten; eine VM öffnet die Konsole direkt im Tab, ohne weitere Anmeldung. Tippen, Einfügen und Strg+Alt+Entf senden echte Tastencodes (deutsches Tastaturlayout, VM mit deutschem Layout), daher kommen auch #, @, {}, ß usw. richtig an. |
 
 **Im SSH-Terminal:**
 - Markierter Text wird automatisch kopiert (wie bei PuTTY).
