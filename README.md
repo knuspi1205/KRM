@@ -14,6 +14,9 @@ GitHub: **https://github.com/knuspi1205/KRM** — die Setups liegen unter **Rele
 |---|---|
 | `KRM-Setup-x64-<Version>.exe` | normale Intel/AMD-PCs und Notebooks |
 | `KRM-Setup-arm64-<Version>.exe` | Windows auf ARM (z. B. Snapdragon-Notebooks) |
+| `KRM-Setup-x64-<Version>.msi` / `KRM-Setup-arm64-<Version>.msi` | dasselbe als MSI-Paket, z. B. für Software-Verteilung/GPO (`msiexec /i KRM-Setup-x64-<Version>.msi /qn`) |
+
+Entweder EXE **oder** MSI verwenden, nicht beides auf demselben PC. „Nach Updates suchen“ in KRM nutzt immer die EXE.
 
 - Das Setup installiert KRM für alle Benutzer nach `C:\Programme\KRM` und fragt dafür nach Administratorrechten. (Beim Update einer alten RDM-1.0.0-Installation bleibt der Ordner `C:\Programme\RDM`, enthält dann aber KRM.)
 - .NET ist bereits enthalten, es muss nichts extra installiert werden. Nur die Microsoft Edge WebView2 Runtime wird gebraucht, die ist bei Windows 10/11 vorhanden.
@@ -34,7 +37,7 @@ KRM prüft beim Start (und über **Ansicht → Nach Updates suchen**), ob auf Gi
    ```powershell
    .\build-release.ps1 -Version 1.0.2
    ```
-   Voraussetzungen auf dem Build-PC: .NET 10 SDK und Inno Setup 6 (`winget install JRSoftware.InnoSetup`). Ergebnis in `dist\`: `KRM-Setup-x64-1.0.2.exe` und `KRM-Setup-arm64-1.0.2.exe`.
+   Voraussetzungen auf dem Build-PC: .NET 10 SDK und Inno Setup 6 (`winget install JRSoftware.InnoSetup`); für die zusätzliche MSI WiX v4 (`dotnet tool install --global wix --version 4.0.6`). Ergebnis in `dist\`: `KRM-Setup-x64-1.0.2.exe`, `KRM-Setup-arm64-1.0.2.exe` und (mit WiX) die beiden `.msi`.
 2. Release auf GitHub veröffentlichen (mit installierter GitHub CLI `gh`):
    ```powershell
    gh release create v1.0.2 dist\KRM-Setup-x64-1.0.2.exe dist\KRM-Setup-arm64-1.0.2.exe --repo knuspi1205/KRM --title "KRM 1.0.2" --notes "Neuerungen ..." --latest
