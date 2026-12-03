@@ -2,7 +2,7 @@
 
 Ein Windows-Programm, das RDP-, SSH-, Web- und VMware-Verbindungen als Tabs in einem Fenster öffnet. Zugangsdaten werden gespeichert, damit du dich nicht jedes Mal neu anmelden musst.
 
-KRM ist mit **WPF** und einem **Menüband (Ribbon)** gebaut, mit Hell/Dunkel-Design. Aktuelle Version: **1.2.1**. Der frühere Windows-Forms-Prototyp liegt in `_alt-winforms\`.
+KRM ist mit **WPF** und einem **Menüband (Ribbon)** gebaut, mit Hell/Dunkel-Design. Aktuelle Version: **1.2.2**. Der frühere Windows-Forms-Prototyp liegt in `_alt-winforms\`.
 
 > **Hinweis zum internen Namen:** Das Produkt heißt „KRM – Knuspis Remote Manager". Der Projektordner (`D:\RDM`), der Code-Namensraum (`namespace RDM`) und der DPAPI-Schlüssel heißen aus Kompatibilitätsgründen weiter „RDM" — das ist nicht sichtbar und darf nicht geändert werden (sonst sind gespeicherte Passwörter nicht mehr lesbar).
 
@@ -56,6 +56,7 @@ Die Dateinamen müssen mit `KRM-Setup-<arch>-` (oder `RDM-Setup-<arch>-`) beginn
 **Baum und Tabs:**
 - **Doppelklick** oder **Enter** öffnet eine Verbindung als Tab. **F2** bearbeitet sie, **Entf** löscht sie.
 - Verbindungen lassen sich per Drag & Drop in Ordner verschieben.
+- KRM merkt sich, welche Ordner beim Beenden auf- bzw. zugeklappt waren, und stellt das beim nächsten Start wieder her.
 - Ein Tab wird mit dem **×** oder der mittleren Maustaste geschlossen.
 
 ## Wie die Anmeldung funktioniert
